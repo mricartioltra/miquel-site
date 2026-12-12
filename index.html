@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miquel Ricart Oltra · Embedded Software Engineer</title>
+<meta name="description" content="Embedded Software Engineer in Rotterdam. C++23, Embedded Linux, PCB design and 3D printing; calisthenics on the side.">
+<!-- Link preview when shared (LinkedIn, WhatsApp, Slack…). Add assets/og-image.png (1200×630). -->
+<meta property="og:title" content="Miquel Ricart Oltra · Embedded Software Engineer">
+<meta property="og:description" content="Embedded Software Engineer in Rotterdam. C++23, Embedded Linux, PCB design and 3D printing; calisthenics on the side.">
+<meta property="og:image" content="assets/og-image.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<!-- Set the theme before the page paints (saved choice, otherwise the device setting). -->
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ===== Shared header: identical on every page ===== -->
+<header class="site-header wrap">
+  <a class="logo" href="index.html">Miquel Ricart Oltra <span class="dot">·</span> <span class="hw">hardware</span> <span class="arrow">↔</span> <span class="sw">software</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a><a href="projects.html">Projects</a><a href="calisthenics.html">Calisthenics</a><a href="library.html">Library</a><a class="nav-cv" href="assets/cv.pdf" download>CV ↓</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.6 6.6 0 0 0 10.7 10.7z"/></svg></button>
+  </nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero-name-box">
+      <p class="dim-line"><span>◀</span><span class="rule"></span><span>1 ENGINEER · 1 ATHLETE · 1 PERSON</span><span class="rule"></span><span>▶</span></p>
+      <h1 class="hero-name">Miquel <span class="accent">Ricart</span></h1>
+    </div>
+    <p class="hero-title">Embedded Software Engineer <span>· one person, two modes</span></p>
+
+    <!-- "Currently" line: edit these three whenever they change -->
+    <p class="now">
+      <span class="now-label"><span class="now-dot"></span>CURRENTLY</span>
+      <span><span class="k-a">building</span> [your current project]</span>
+      <span><span class="k-c">training</span> front lever</span>
+      <span><span class="k-m">reading</span> [book title]</span>
+    </p>
+
+    <!-- Engineer · Badge · Athlete. On screens under 1100px wide the badge moves to the top (see .badge-wrap in site.css). -->
+    <div class="hero-grid">
+
+      <article class="panel panel--a mode">
+        <div class="panel-label"><span>MODE A · TECH</span><span>ZONE: <span class="chip">HW</span> + <span class="chip">SW</span></span></div>
+        <div>
+          <!-- Replace with assets/engineer.jpg (landscape, about 1200×750) -->
+          <img class="mode-photo" src="assets/engineer.svg" alt="Miquel at the workbench" width="1200" height="750" loading="lazy">
+          <div style="color: var(--a)"><svg class="wave" viewBox="0 0 300 30" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><polyline points="0,26 20,26 20,4 34,4 34,26 70,26 70,4 120,4 120,26 132,26 132,4 146,4 146,26 200,26 200,4 260,4 260,26 300,26"/><polyline points="0,26 20,26 20,4 34,4 34,26 70,26 70,4 120,4 120,26 132,26 132,4 146,4 146,26 200,26 200,4 260,4 260,26 300,26" transform="translate(300 0)"/></g></svg></div>
+          <h2>Engineer</h2>
+          <p class="tagline">Bridging the gap between Hardware and Software</p>
+          <ul class="list">
+            <li>BSc Electronics · MSc Embedded CS</li>
+            <li>C++23 · Python · Embedded</li>
+            <li>3D printing · PCB design · Robotics</li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="badge-wrap">
+        <div class="badge" data-badge>
+
+          <!-- Badge front -->
+          <div class="badge-face badge-front">
+            <div class="badge-slot"></div>
+            <div class="badge-id">
+              <!-- Replace with your photo: assets/photo.jpg (portrait, roughly 3:4) -->
+              <img class="badge-photo" src="assets/photo.svg" alt="Portrait of Miquel Ricart Oltra" width="128" height="171">
+              <div>
+                <p class="badge-name">Miquel Ricart Oltra</p>
+                <p class="badge-role">Embedded Software Engineer</p>
+                <p class="badge-tags"><span class="t-hw">HW</span><span class="t-sw">SW</span><span class="t-access">ACCESS</span></p>
+              </div>
+            </div>
+            <dl class="badge-contact">
+              <dt>email</dt><dd><a href="mailto:you@example.com">you@example.com</a></dd>
+              <dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/your-handle">in/your-handle</a></dd>
+              <dt>github</dt><dd><a href="https://github.com/your-handle">@your-handle</a></dd>
+              <dt>location</dt><dd>Rotterdam, the Netherlands</dd>
+            </dl>
+            <div class="badge-barcode"><div class="bars" aria-hidden="true"></div><div class="meta"><span>MR-2026</span><span>valid: always</span></div></div>
+            <button type="button" class="badge-flip" data-flip>↻ flip badge · save my contact</button>
+            <div class="badge-stripe" aria-hidden="true"><span></span><span></span></div>
+          </div>
+
+          <!-- Badge back -->
+          <div class="badge-face badge-back">
+            <div class="badge-slot"></div>
+            <div class="badge-head"><span>BACK · MR-2026</span><span class="vcf">contact.vcf</span></div>
+            <!-- Generate the real QR from assets/miquel-ricart.vcf (see README) -->
+            <div class="badge-qr"><img src="assets/qr-contact.svg" alt="QR code that saves Miquel's contact details" width="160" height="160"></div>
+            <h3>Scan to save my contact</h3>
+            <p>Name, email, LinkedIn and GitHub, in one tap.</p>
+            <a class="btn" href="assets/miquel-ricart.vcf" download>Download contact card</a>
+            <div class="spacer"></div>
+            <button type="button" class="badge-flip" data-flip>↻ back to the front</button>
+            <div class="badge-stripe" aria-hidden="true"><span></span><span></span></div>
+          </div>
+
+        </div>
+      </div>
+
+      <article class="panel panel--c mode">
+        <div class="panel-label"><span>MODE B · PARK</span><span>ZONE: <span class="chip">SW</span> + <span class="chip">BW</span></span></div>
+        <div>
+          <!-- Replace with assets/athlete.jpg (landscape, about 1200×750) -->
+          <img class="mode-photo" src="assets/athlete.svg" alt="Miquel training calisthenics" width="1200" height="750" loading="lazy">
+          <div style="color: var(--c)"><svg class="wave" viewBox="0 0 300 30" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><polyline points="0,4 40,4 40,26 52,26 52,4 64,4 64,26 76,26 76,4 88,4 88,26 160,26 160,4 172,4 172,26 184,26 184,4 196,4 196,26 290,26 290,4 300,4"/><polyline points="0,4 40,4 40,26 52,26 52,4 64,4 64,26 76,26 76,4 88,4 88,26 160,26 160,4 172,4 172,26 184,26 184,4 196,4 196,26 290,26 290,4 300,4" transform="translate(300 0)"/></g></svg></div>
+          <h2>Athlete</h2>
+          <p class="tagline">Training bodyweight skills with the same patience as debugging</p>
+          <ul class="list">
+            <li>Calisthenics · Gym · Street Lifting</li>
+            <li>Muscle-up · Front Lever · Heavy weights</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="section section-head">
+    <div>
+      <p class="eyebrow" style="color: var(--a)">ALL DIMENSIONS IN CURIOSITY UNITS</p>
+      <h2 class="section-title" style="margin-top: 6px">About me</h2>
+    </div>
+    <div class="prose">
+      <p>I'm an embedded software engineer who started on the hardware side: a BSc in Electronics Engineering, then an MSc in Embedded Systems in Computer Science. Today I build software for Embedded Linux, writing C++23 by choice and Python whenever it's the faster route.</p>
+      <p>Outside work I'm usually making something: CAD, 3D-printed parts, small boards and the firmware that ties them together, with some AI tooling along the way.</p>
+      <p>The rest goes to calisthenics, most days of the week, and to a good book in the evenings. The tabs below go deeper.</p>
+    </div>
+  </section>
+
+  <!-- ===== Links to the three pages ===== -->
+  <section class="section card-grid">
+    <a class="panel panel--a tab" href="projects.html">
+      <p class="tab-label">SHEET 2</p>
+      <p class="tab-title">Projects &amp; interests</p>
+      <p class="tab-desc">Embedded builds, prototypes and other things I've made.</p>
+    </a>
+    <a class="panel panel--c tab" href="calisthenics.html">
+      <p class="tab-label">SET 3</p>
+      <p class="tab-title">Calisthenics</p>
+      <p class="tab-desc">Skill tree, progressions, progress clips.</p>
+    </a>
+    <a class="panel panel--muted tab" href="library.html">
+      <p class="tab-label">SHELF 4</p>
+      <p class="tab-title">Library</p>
+      <p class="tab-desc">Books I've read and what stayed with me.</p>
+    </a>
+  </section>
+
+  <section class="section">
+    <div class="cta" id="cv">
+      <h2>Career, compiled</h2>
+      <a class="btn" href="assets/cv.pdf" download>Download CV</a>
+    </div>
+  </section>
+</main>
+
+<!-- ===== Shared footer: identical on every page ===== -->
+<footer class="site-footer wrap">
+  <span>© <span data-year>2026</span> Miquel Ricart Oltra</span>
+  <span>I make small computers do big things</span>
+</footer>
+</body>
+</html>

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Ricart Oltra;Miquel;;;
+FN:Miquel Ricart Oltra
+TITLE:Embedded Software Engineer
+EMAIL;TYPE=INTERNET:you@example.com
+URL:https://www.linkedin.com/in/your-handle
+URL:https://github.com/your-handle
+ADR;TYPE=HOME:;;;Rotterdam;;;Netherlands
+END:VCARD
