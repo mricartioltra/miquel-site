@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers settings for this static site.
+  // "name" must match the Project name in the Cloudflare dashboard.
+  "name": "miquelro",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    // Publish the files in this folder (index.html, css/, js/, assets/ …)
+    "directory": "."
+  }
+}
