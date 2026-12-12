@@ -4,3 +4,4 @@ wrangler.jsonc
 README.md
 _template.html
 node_modules
+.wrangler
