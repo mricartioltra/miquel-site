@@ -245,7 +245,20 @@ p { margin: 0; }
 .badge-back { position: absolute; inset: 0; transform: rotateY(180deg); align-items: center; text-align: center; overflow: auto; }
 .badge-slot { width: 64px; height: 10px; border-radius: 6px; background: var(--badge-ink); margin: 14px auto 0; flex: none; }
 .badge-id { display: flex; gap: 14px; align-items: center; padding: 26px 18px 14px; }
-.badge-photo { flex: 0 0 128px; aspect-ratio: 3 / 4; border-radius: 6px; object-fit: cover; background: var(--badge-photo); width: 128px; height: auto; }
+.badge-photo {                                  /* 3:4 window onto the photo inside it */
+  flex: 0 0 128px; width: 128px; aspect-ratio: 3 / 4; border-radius: 6px;
+  overflow: hidden; background: var(--badge-photo); container-type: size;
+}
+/* Zoom and aim, set on the <img>: --zoom (1 = photo fits the width), and --x / --y,
+   the point to centre (% across / down the photo). Clamped so no gap ever shows. */
+.badge-photo img {
+  --zoom: 1; --x: 50%; --y: 50%;
+  width: 100%; height: auto; max-width: none; transform-origin: 0 0;
+  transform:
+    translate(clamp(calc(100cqw - var(--zoom) * 100%), calc(50cqw - var(--zoom) * var(--x)), 0px),
+              clamp(calc(100cqh - var(--zoom) * 100%), calc(50cqh - var(--zoom) * var(--y)), 0px))
+    scale(var(--zoom));
+}
 .badge-name { font-weight: 800; font-size: 24px; line-height: 1.05; letter-spacing: -0.03em; }
 .badge-role { margin-top: 4px; font-size: 13px; color: var(--badge-muted); }
 .badge-tags { margin-top: 10px; display: inline-flex; gap: 4px; font-family: var(--font-mono); font-size: 11px; }
