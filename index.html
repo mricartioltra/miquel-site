@@ -27,7 +27,8 @@
 <header class="site-header wrap">
   <a class="logo" href="index.html">Miquel Ricart Oltra <span class="dot">·</span> <span class="hw">hardware</span> <span class="arrow">↔</span> <span class="sw">software</span></a>
   <nav class="nav" aria-label="Main">
-    <a href="index.html" aria-current="page">Home</a><a href="projects.html">Projects</a><a href="calisthenics.html">Calisthenics</a><a href="library.html">Library</a><a class="nav-cv" href="assets/cv.pdf" download>CV ↓</a>
+    <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="nav-links" id="nav-links"><a href="index.html" aria-current="page">Home</a><a href="projects.html">Projects</a><a href="calisthenics.html">Calisthenics</a><a href="library.html">Library</a><a class="nav-cv" href="assets/cv.pdf" download>CV ↓</a></div>
     <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.6 6.6 0 0 0 10.7 10.7z"/></svg></button>
   </nav>
 </header>
@@ -42,12 +43,12 @@
     </div>
     <p class="hero-title">Embedded Software Engineer <span>· one person, two modes</span></p>
 
-    <!-- "Currently" line: edit these three whenever they change -->
+    <!-- "Currently" line: the values live at the top of js/site.js (NOW) -->
     <p class="now">
       <span class="now-label"><span class="now-dot"></span>CURRENTLY</span>
-      <span><span class="k-a">building</span> [your current project]</span>
-      <span><span class="k-c">training</span> front lever</span>
-      <span><span class="k-m">reading</span> [book title]</span>
+      <span><span class="k-a">building</span> <span data-now="building"></span></span>
+      <span><span class="k-c">training</span> <span data-now="training"></span></span>
+      <span><span class="k-m">reading</span> <span data-now="reading"></span></span>
     </p>
 
     <!-- Engineer · Badge · Athlete. On screens under 1100px wide the badge moves to the top (see .badge-wrap in site.css). -->
@@ -90,7 +91,7 @@
               <dt>github</dt><dd><a href="https://github.com/your-handle">@your-handle</a></dd>
               <dt>location</dt><dd>Rotterdam, the Netherlands</dd>
             </dl>
-            <div class="badge-barcode"><div class="bars" aria-hidden="true"></div><div class="meta"><span>MR-2026</span><span>valid: always</span></div></div>
+            <div class="badge-barcode"><div class="bars" data-barcode aria-hidden="true"></div><div class="meta"><span>MR-2026</span><span>valid: always</span></div></div>
             <button type="button" class="badge-flip" data-flip>↻ flip badge · save my contact</button>
             <div class="badge-stripe" aria-hidden="true"><span></span><span></span></div>
           </div>
