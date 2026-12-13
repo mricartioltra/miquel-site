@@ -3,7 +3,7 @@
    these with <span data-now="building"></span> (or "training", "reading").
    Leave a value empty ('') to hide that item. */
 var NOW = {
-  building: 'Agentinc Workflow',
+  building: 'Agentic Workflow',
   training: 'Front Lever Pull-ups',
   reading:  'C++ Software Design'
 };
